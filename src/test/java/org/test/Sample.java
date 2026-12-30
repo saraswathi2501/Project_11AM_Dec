@@ -17,11 +17,13 @@ public static void main(String[] args) throws IOException {
 	url("https://www.facebook.com/");
 		
 	LoginPage l=new LoginPage();
+	
 	sendkey(l.getUser(), "sara");
 	
 	sendkey(l.getPass(), "12345");
 	
 	//click(l.getBtn());
 	
+	System.out.println("--Tests--");
 }
 }

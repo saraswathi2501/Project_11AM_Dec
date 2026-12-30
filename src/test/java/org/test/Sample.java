@@ -25,5 +25,8 @@ public static void main(String[] args) throws IOException {
 	//click(l.getBtn());
 	
 	System.out.println("--Tests--");
+	System.out.println("Test1");
+	System.out.println("Test2");
+	System.out.println("Test3");
 }
 }
